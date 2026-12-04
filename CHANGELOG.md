@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- **rmcp 3.12.1**, version 0.9.7 — exact-pinned to the HERO workspace's rmcp,
+  so the app still links one copy. Nothing this server sends changes. Over
+  stdio, a request longer than the line limit is now answered with an error
+  instead of dropped (rust-sdk#1471), and a client notification sent before
+  the first request no longer ends the session (#1506).
 - **rmcp 3.12.0**, version 0.9.6 — exact-pinned to the HERO workspace's rmcp,
   so the app still links one copy. Nothing this server sends changes: its tools
   are described by explicit attributes or by doc comments placed where 3.11.0
