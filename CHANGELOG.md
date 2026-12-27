@@ -12,6 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- **rmcp 3.17.0**, version 0.9.10: exact-pinned to the HERO workspace's rmcp,
+  so the app still links one copy. Nothing this server sends changes: its name
+  and version are set by hand, so the macros' new default server info
+  (rust-sdk#1711) is not used, and the rest of 3.16 and 3.17 is OAuth and the
+  client. A notification sent while `initialize` is being answered now goes
+  out after the answer instead of waiting on it (#1647). tokio 1.55 no longer
+  depends on `parking_lot`, so the tree has one copy of it.
 - **rmcp 3.12.1**, version 0.9.7 — exact-pinned to the HERO workspace's rmcp,
   so the app still links one copy. Nothing this server sends changes. Over
   stdio, a request longer than the line limit is now answered with an error
